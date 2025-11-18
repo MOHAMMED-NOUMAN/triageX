@@ -1,0 +1,62 @@
+[
+  {
+    "caseId": "c_001",
+    "patientName": "N/A",
+    "modality": "xray",
+    "severity": 0.92,
+    "triageLevel": "Critical",
+    "thumbnail": "/sample-images/chest_xray_frontal.png",
+    "timestamp": "2025-11-18T10:00:00Z",
+    "assignedTeam": "Field team A",
+    "status": "new",
+    "images": ["/sample-images/chest_xray_frontal.png"],
+    "heatmap": "/sample-images/heatmap_chest_xray.png",
+    "diagnosis": "Tension pneumothorax ",
+    "confidence": 0.92,
+    "notes": [],
+    "auditTrail": [
+      { "id": "a1", "type": "uploaded", "at": "2025-11-18T09:58:00Z" },
+      { "id": "a2", "type": "triaged", "at": "2025-11-18T10:00:00Z", "details": "AI triage: Critical" }
+    ]
+  },
+  {
+    "caseId": "c_002",
+    "patientName": "N/A",
+    "modality": "ct",
+    "severity": 0.75,
+    "triageLevel": "Urgent",
+    "thumbnail": "/sample-images/head_ct_slice.png",
+    "timestamp": "2025-11-18T10:05:00Z",
+    "assignedTeam": "Remote team 1",
+    "status": "in_review",
+    "images": ["/sample-images/head_ct_slice.png"],
+    "heatmap": "/sample-images/heatmap_head_ct.png",
+    "diagnosis": "Intracranial hemorrhage",
+    "confidence": 0.88,
+    "notes": [],
+    "auditTrail": [
+      { "id": "b1", "type": "uploaded", "at": "2025-11-18T10:02:00Z" },
+      { "id": "b2", "type": "triaged", "at": "2025-11-18T10:05:00Z", "details": "AI triage: Urgent" }
+    ]
+  },
+  {
+    "caseId": "c_003",
+    "patientName": "N/A",
+    "modality": "mri",
+    "severity": 0.4,
+    "triageLevel": "Stable",
+    "thumbnail": "/sample-images/brain_mri_slice.png",
+    "timestamp": "2025-11-18T10:10:00Z",
+    "assignedTeam": "Field team B",
+    "status": "new",
+    "images": ["/sample-images/brain_mri_slice.png"],
+    "heatmap": "/sample-images/heatmap_brain_mri.png",
+    "diagnosis": "No acute finding",
+    "confidence": 0.76,
+    "notes": [],
+    "auditTrail": [
+      { "id": "c1", "type": "uploaded", "at": "2025-11-18T10:08:00Z" },
+      { "id": "c2", "type": "triaged", "at": "2025-11-18T10:10:00Z", "details": "AI triage: Stable" }
+    ]
+  }
+]

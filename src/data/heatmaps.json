@@ -1,0 +1,20 @@
+[
+  {
+    "caseId": "c_001",
+    "heatmapUrl": "/sample-images/heatmap_chest_xray.png",
+    "legend": {
+      "low": "Cool blue",
+      "high": "Warm red",
+      "threshold": 0.8
+    }
+  },
+  {
+    "caseId": "c_002",
+    "heatmapUrl": "/sample-images/heatmap_head_ct.png",
+    "legend": {
+      "low": "Cool blue",
+      "high": "Warm red",
+      "threshold": 0.8
+    }
+  }
+]
